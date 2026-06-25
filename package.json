@@ -1,0 +1,19 @@
+{
+  "name": "registro-usuarios",
+  "version": "1.0.0",
+  "description": "sistema de registro de usuarios",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MatiasMorales-17/Evaluacion-_26_06.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MatiasMorales-17/Evaluacion-_26_06/issues"
+  },
+  "homepage": "https://github.com/MatiasMorales-17/Evaluacion-_26_06#readme"
+}
