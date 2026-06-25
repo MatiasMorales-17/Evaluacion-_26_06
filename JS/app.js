@@ -72,7 +72,7 @@ function crearInfoCargada(data) {
     card.className = "info-card";
 
     const titulo = document.createElement("h2");
-    titulo.textContent = "Último inicio de sesión cargado";
+titulo.textContent = "Último usuario registrado";
     card.appendChild(titulo);
 
     const usuarioElemento = document.createElement("p");
@@ -111,7 +111,7 @@ async function enviarFormulario(event) {
 
         const result = await response.json();
         if (result.success) {
-            confirmationMessage.textContent = "Inicio de sesión exitoso.";
+            confirmationMessage.textContent = "Registro exitoso.";
             formulario.reset();
             usuario.classList.remove("correcto", "incorrecto");
             correo.classList.remove("correcto", "incorrecto");
@@ -143,7 +143,7 @@ async function cargarUltimoRegistro() {
             actualizarEstado(password, false);
             actualizarEstado(confirmarPassword, false);
             crearInfoCargada(result.data);
-            confirmationMessage.textContent = "Información cargada del último inicio de sesión.";
+            confirmationMessage.textContent = "Información cargada del último registro.";
         } else {
             confirmationMessage.textContent = result.message || "No hay datos guardados aún.";
         }
