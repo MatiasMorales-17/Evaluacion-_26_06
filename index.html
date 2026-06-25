@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de usuarios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Registro de usuarios</h1>
+        <form id="formulario">
+            <label for="usuario">Nombre de usuario:</label>
+            <input type="text" id="usuario" name="usuario" placeholder="ingrese usuario">
+            <p id="usuarioError" class="error"></p>
+
+            <label for="correo">Correo electrónico:</label>
+            <input type="text" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+            <p id="emailError" class="error"></p>
+
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres">
+            <p id="passwordError" class="error"></p>
+
+            <label for="confirmarPassword">Confirmar contraseña:</label>
+            <input type="password" id="confirmarPassword" name="confirmarPassword" placeholder="Repite tu contraseña">
+            <p id="confirmarPasswordError" class="error"></p>
+
+            <button id="btnEnviar" type="submit">Registrarme</button>
+
+        </form>
+        <div id="confirmationMessage" class="success"></div>
+        <div id="infoCargada"></div>
+    </div>
+
+    <script src="js/validaciones.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
