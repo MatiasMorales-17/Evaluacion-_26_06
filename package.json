@@ -4,6 +4,7 @@
   "description": "sistema de registro de usuarios",
   "main": "server.js",
   "scripts": {
+    "start": "node JS/server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -15,5 +16,10 @@
   "bugs": {
     "url": "https://github.com/MatiasMorales-17/Evaluacion-_26_06/issues"
   },
-  "homepage": "https://github.com/MatiasMorales-17/Evaluacion-_26_06#readme"
+  "homepage": "https://github.com/MatiasMorales-17/Evaluacion-_26_06#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.5"
+  }
 }
